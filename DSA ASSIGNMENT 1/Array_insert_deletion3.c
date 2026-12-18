@@ -1,3 +1,12 @@
+3) Write a C program to Insert an element at a given position and delete an element from a given position.
+
+Constraints:
+1<= N <= 99 (array capacity is 100, so one insert always fits)
+-10^9 <= arr[i] <= 10^9
+Insert position: 1<= pos <= N+1
+Delete position: 1<= pos <= current size (after the insertion)
+
+solution :
 #include <stdio.h>
 
 int main()
