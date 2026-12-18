@@ -1,4 +1,4 @@
-
+2) Given a string containing just the characters '(' and '), return the length of the longest valid (well-formed) parentheses substring.
 #include <stdio.h>
 #include <string.h>
 
