@@ -1,8 +1,23 @@
+1) Write a C Program to remove duplicate elements in array.
+
+Constraints:
+
+1<=N<=1000
+
+-10^9 <= arr[i] <= 10^9
+
+Input Format:
+
+First line: integer N. Second line: N space-separated integers.
+
+Output Format:
+solution :
+
 #include <stdio.h>
 
 int main()
 {
-    int a[100], n, i, j, k;
+    int a[100],n, i, j, k;
 
     printf("Enter n:");
     scanf("%d", &n);
