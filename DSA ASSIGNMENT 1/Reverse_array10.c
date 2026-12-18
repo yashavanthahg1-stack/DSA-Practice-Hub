@@ -1,3 +1,14 @@
+10) Reverse an Array (Two-Pointer Pattern)
+Problem Statement: Given an array arr[] of size N, write a program to reverse the array so that the first element becomes the last element, the second element becomes the second to last, and so on. The modification must be done in-place.
+Constraints:
+1<=N<= 10^6
+-10^9 <= arr[i] <= 10^9
+Input Format:
+An integer N representing the array size. N space-separated integers representing elements of the array.
+Output Format:
+Print the array elements in reversed order, separated by spaces.
+
+Solution Code:
 #include <stdio.h>
 
 int main()
