@@ -1,3 +1,18 @@
+7) You are given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target. You may assume that each input would have exactly one solution, and you may not use the same element twice. You can return the answer in any order.
+
+Constraints:
+2 nums.length <= 10^4
+-10*9 = nums[i] <= 10^9
+-10^9 target <= 10^9
+Only one valid answer exists.
+Example 1: nums [2.7.11.15), target = 9-> [0,1]
+Example 2: nums [3.2.4]. target=6-> [1.2] Example 3: nums [3.3], target=6>[0,1]
+Input Format:
+Line 1: N (size of nums). Line 2. N integers. Line 3: target.
+Output Format:
+Print the two indices in the form [ij
+
+Solution Code:
 #include <stdio.h>
 
 int main()
