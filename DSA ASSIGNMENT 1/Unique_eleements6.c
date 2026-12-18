@@ -1,3 +1,14 @@
+6) Write a program in C to print all unique elements in an array.
+Constraints:
+1 <= N <= 1000
+-10^3 <= arr[i] <= 10^3
+Unique element = an element that appears exactly once in the array.
+Input Format:
+First line: integer N. Second line: N space-separated integers.
+Output Format:
+Print all elements that occur exactly once (in input order), or 'No unique elements'.
+
+Solution Code:
 #include <stdio.h>
 
 int main()
