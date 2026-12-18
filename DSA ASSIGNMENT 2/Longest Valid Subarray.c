@@ -1,4 +1,5 @@
-
+15) You are given an array of integers nums and an integer limit. Return the size of the longest non-empty 
+subarray such that the absolute difference between every pair of elements in this subarray is less than or equal to limit.
 #include <stdio.h>
 
 int main()
