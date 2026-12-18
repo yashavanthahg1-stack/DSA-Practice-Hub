@@ -1,2 +1,2 @@
-# DSA-PROGRAM-USING-C
+# DSA-PROGRAM-IN-C
 Data Structures and Algorithms Programs Using C language
