@@ -1,3 +1,9 @@
+4) Write a C Program to Count frequency of each element.
+Constraints:
+1<=N<=1000
+-10^9 <= arr[i] <= 10^9
+
+solution :
 #include <stdio.h>
 
 int main()
