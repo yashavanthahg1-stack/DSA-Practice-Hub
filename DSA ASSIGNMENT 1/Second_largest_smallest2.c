@@ -1,3 +1,9 @@
+2) Write a C program to Find the second largest and second smallest element in the array.
+Constraints:
+2<=N<=1000-10^9 <= arr[i] <= 10^9
+Second largest/smallest are DISTINCT values (duplicates of the max/min are not counted). At least 2 distinct values are needed.
+
+solution :
 #include <stdio.h>
 #include <limits.h>
 
