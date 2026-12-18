@@ -1,4 +1,7 @@
+11) Given the roots of two binary trees p and q, write a function to check if they are the same or not. 
+Two binary trees are considered the same if they are structurally Identical, and the nodes have the same value.
 
+solution:
 #include <stdio.h>
 #include <stdlib.h>
 
