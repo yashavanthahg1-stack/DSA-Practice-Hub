@@ -1,3 +1,14 @@
+5) Write a C Program to Left rotate an array and also Right rotate an array.
+
+Constraints:
+1<= N <= 1000
+Input Format:
+Line 1: N. Line 2: N integers. Line 3: number of positions k to rotate (k>= 0).
+Output Format:
+Print the left rotated array on the first line and the right rotated array on the second line
+
+Solution Code :
+
 #include <stdio.h>
 
 int main()
