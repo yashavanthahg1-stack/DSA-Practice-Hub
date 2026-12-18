@@ -1,3 +1,14 @@
+9) Given an integer array arr of size N, find the contiguous subarray (containing at least one number) which has the largest sum and return its sum.
+
+Constraints:
+1<= N <= 10^5 (The array can hold up to 100,000 elements)
+-10^4 <= arr[i] <= 10^4 (Individual elements fit within standard integer limits)
+Input Format:
+First line: integer N. Second line: N space-separated integers.
+Output Format:
+Print a single integer. the largest subarray sum.
+
+Solution Code:
 #include <stdio.h>
 
 int main()
