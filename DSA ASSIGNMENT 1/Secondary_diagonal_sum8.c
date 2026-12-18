@@ -1,3 +1,14 @@
+8) Write a program in C to find the sum of the right diagonals of a matrix.
+
+Constraints:
+max value is 100
+The input size chosen by the user must satisfy 1 <= size <= max to avoid running into Segmentation Faults or stack overflows
+Input Format:
+Line 1: size n of the n x n matrix. Next n lines: n integers each.
+Output Format:
+Print the sum of the elements on the right (secondary) diagonal.
+
+Solution Code:
 #include <stdio.h>
 
 int main()
