@@ -1,3 +1,8 @@
+3) You are given the heads of two sorted linked lists list1 and list2. Merge the two lists into one sorted list. 
+The merged list must contain all the original nodes, with their links rearranged so that the values are in non-decreasing order.
+Return the head of the merged linked list.
+
+solution :
 #include <stdio.h>
 #include <stdlib.h>
 
